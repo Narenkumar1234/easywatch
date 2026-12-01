@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — EasyWatch</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      line-height: 1.65;
+      color: #101828;
+      background: #FFFFFF;
+      margin: 0;
+      padding: 40px 20px;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #E4E7EC;
+      border-radius: 6px;
+      padding: 36px 32px;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 6px;
+    }
+    .brand-row img { width: 28px; height: 28px; border-radius: 6px; }
+    h1 {
+      margin: 0;
+      font-size: 26px;
+      color: #101828;
+    }
+    h2 {
+      margin: 26px 0 8px;
+      font-size: 17px;
+      color: #101828;
+    }
+    p, li {
+      font-size: 15px;
+      color: #475467;
+    }
+    p { margin: 0 0 12px; }
+    ul {
+      margin: 0 0 12px;
+      padding-left: 20px;
+    }
+    li + li { margin-top: 6px; }
+    code {
+      background: #F6F7F9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13.5px;
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+    }
+    .meta {
+      color: #667085;
+      font-size: 14px;
+      margin-bottom: 20px;
+    }
+    a {
+      color: #2F5BEA;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    footer {
+      margin-top: 28px;
+      padding-top: 18px;
+      border-top: 1px solid #E4E7EC;
+      font-size: 14px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0D1117; color: #E6EDF3; }
+      main { background: #161B22; border-color: #30363D; }
+      h1, h2 { color: #E6EDF3; }
+      p, li { color: #8B949E; }
+      .meta { color: #8B949E; }
+      code { background: #21262D; color: #E6EDF3; }
+      a { color: #6C8CFF; }
+      footer { border-color: #30363D; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand-row">
+      <img src="icon128.png" alt="EasyWatch icon">
+      <h1>EasyWatch Privacy Policy</h1>
+    </div>
+    <p class="meta">Last updated: 1 December 2026</p>
+
+    <p>
+      <strong>EasyWatch</strong> is a free, open-source Chrome extension for auto-refreshing tabs and alerting you when a selected element or page changes. EasyWatch collects <strong>no personal data</strong>, uses <strong>no analytics or tracking</strong>, and sends <strong>nothing to any external server</strong>.
+    </p>
+
+    <h2>No data leaves your browser</h2>
+    <p>
+      EasyWatch has no accounts, no cloud backend, and makes no network requests of its own. All watches, settings, and change history (up to 20 snapshots per watched tab) are stored locally in your browser using <code>chrome.storage</code> (<code>chrome.storage.local</code> and <code>chrome.storage.session</code>).
+    </p>
+
+    <h2>How page checking works</h2>
+    <p>
+      EasyWatch only reloads the specific tab you chose to watch and reads the selected element (or visible page text) locally inside your browser to compare it with the previous value. Nothing is uploaded or shared with third parties.
+    </p>
+
+    <h2>Permissions explained</h2>
+    <ul>
+      <li><code>storage</code>: Saves your watches, settings, and local change history in <code>chrome.storage.local</code>, plus temporary element selections in <code>chrome.storage.session</code>.</li>
+      <li><code>alarms</code>: Schedules reliable refresh timers across browser service-worker sleep for intervals of 30 seconds or longer.</li>
+      <li><code>notifications</code>: Displays desktop alerts when a watched element or page changes.</li>
+      <li><code>scripting</code>: Injects the local element picker overlay, text reader, and optional countdown pill into tabs you choose to watch.</li>
+      <li><code>activeTab</code>: Lets you pick an element on the current tab when you open EasyWatch without requiring install-time access to all sites.</li>
+      <li><code>offscreen</code>: Plays built-in WebAudio alert sounds when a change is detected.</li>
+      <li><code>optional_host_permissions</code> (<code>http://*/*</code>, <code>https://*/*</code>): Requested one site at a time only when you press <strong>Start watching</strong>, so EasyWatch can check the picked element after that tab reloads.</li>
+    </ul>
+
+    <h2>Deleting your data</h2>
+    <p>
+      You can clear all change history or stop watches at any time from the popup or Settings page, and review or revoke site permissions in <code>chrome://extensions</code>. Uninstalling EasyWatch removes all locally stored extension data.
+    </p>
+
+    <h2>Contact</h2>
+    <p>
+      If you have questions about this privacy policy, email <a href="mailto:narenkumar2001@gmail.com">narenkumar2001@gmail.com</a> or open an issue on <a href="https://github.com/Narenkumar1234/easywatch/issues">GitHub</a>.
+    </p>
+
+    <footer>
+      <a href="index.html">Back to EasyWatch</a>
+      <a href="https://github.com/Narenkumar1234/easywatch">GitHub Repository</a>
+    </footer>
+  </main>
+</body>
+</html>

@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KeyCraft Pro 75% Mechanical Keyboard — Shop Watch Fixture</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, "Segoe UI", system-ui, sans-serif;
+      background: #f8fafc;
+      color: #0f172a;
+      font-size: 14px;
+      line-height: 1.5;
+    }
+    .site-header {
+      background: #ffffff;
+      border-bottom: 1px solid #e2e8f0;
+      padding: 12px 32px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+    .store-brand {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-weight: 700;
+      font-size: 16px;
+      color: #0f172a;
+      letter-spacing: -0.01em;
+    }
+    .store-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: #2563eb;
+    }
+    .search-bar {
+      flex: 1;
+      max-width: 420px;
+      height: 34px;
+      padding: 0 12px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      background: #f8fafc;
+      color: #64748b;
+      display: flex;
+      align-items: center;
+      font-size: 13px;
+    }
+    .header-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+      font-size: 13px;
+      color: #475569;
+    }
+    .cart-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #f1f5f9;
+      color: #0f172a;
+      font-weight: 600;
+      font-size: 12px;
+    }
+    .page-wrap {
+      max-width: 1060px;
+      margin: 22px auto 40px;
+      padding: 0 24px;
+    }
+    .breadcrumb {
+      font-size: 12px;
+      color: #64748b;
+      margin-bottom: 14px;
+    }
+    .promo-banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 9px 14px;
+      border-radius: 6px;
+      background: #eff6ff;
+      border: 1px solid #bfdbfe;
+      color: #1e3a8a;
+      font-size: 12px;
+      margin-bottom: 18px;
+    }
+    .promo-badge {
+      font-weight: 700;
+      text-transform: uppercase;
+      font-size: 10px;
+      letter-spacing: 0.04em;
+      padding: 2px 6px;
+      border-radius: 4px;
+      background: #2563eb;
+      color: #ffffff;
+      margin-right: 8px;
+    }
+    .promo-meta {
+      font-family: ui-monospace, Menlo, Consolas, monospace;
+      font-size: 11px;
+      color: #3b82f6;
+      white-space: nowrap;
+    }
+    .product-layout {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    .gallery-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 24px;
+    }
+    .gallery-stage {
+      height: 300px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .thumb-row {
+      display: flex;
+      gap: 10px;
+      margin-top: 12px;
+    }
+    .thumb {
+      width: 64px;
+      height: 48px;
+      border-radius: 5px;
+      border: 1px solid #e2e8f0;
+      background: #f8fafc;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      color: #64748b;
+    }
+    .thumb.active {
+      border-color: #2563eb;
+      background: #eff6ff;
+      color: #1d4ed8;
+      font-weight: 600;
+    }
+    .product-card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 8px;
+      padding: 22px 24px;
+    }
+    .brand-tag {
+      font-size: 11px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #2563eb;
+      margin-bottom: 4px;
+    }
+    #product-title {
+      margin: 0;
+      font-size: 22px;
+      font-weight: 700;
+      line-height: 1.25;
+      color: #0f172a;
+    }
+    .rating-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 8px;
+      font-size: 12px;
+      color: #475569;
+    }
+    .stars {
+      color: #d97706;
+      font-weight: 700;
+      letter-spacing: 1px;
+    }
+    .price-box {
+      margin-top: 16px;
+      padding: 14px 16px;
+      border-radius: 6px;
+      background: #f8fafc;
+      border: 1px solid #e2e8f0;
+    }
+    .price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      font-size: 14px;
+      color: #475569;
+    }
+    .price-now {
+      font-size: 26px;
+      font-weight: 700;
+      color: #0f172a;
+      font-variant-numeric: tabular-nums;
+    }
+    .price-mrp {
+      font-size: 14px;
+      color: #94a3b8;
+      text-decoration: line-through;
+    }
+    .sold-out-note {
+      font-size: 18px;
+      font-weight: 600;
+      color: #b91c1c;
+    }
+    .stock-row {
+      margin-top: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12px;
+    }
+    .stock-badge {
+      display: inline-block;
+      padding: 2px 8px;
+      border-radius: 4px;
+      background: #fef3c7;
+      border: 1px solid #fde68a;
+      color: #92400e;
+      font-weight: 600;
+    }
+    .specs-list {
+      margin: 16px 0;
+      padding-left: 18px;
+      color: #334155;
+      font-size: 13px;
+    }
+    .specs-list li + li {
+      margin-top: 4px;
+    }
+    .cta-group {
+      display: flex;
+      gap: 10px;
+      margin-top: 16px;
+    }
+    .btn-buy {
+      flex: 1;
+      height: 38px;
+      border-radius: 6px;
+      border: 1px solid #1d4ed8;
+      background: #2563eb;
+      color: #ffffff;
+      font-weight: 600;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .btn-wishlist {
+      height: 38px;
+      padding: 0 16px;
+      border-radius: 6px;
+      border: 1px solid #cbd5e1;
+      background: #ffffff;
+      color: #0f172a;
+      font-weight: 500;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    .ad-box {
+      margin-top: 18px;
+      padding: 12px 14px;
+      border-radius: 6px;
+      background: #ffffff;
+      border: 1px dashed #cbd5e1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 12px;
+    }
+    .ad-tag {
+      font-size: 10px;
+      font-weight: 600;
+      text-transform: uppercase;
+      color: #64748b;
+      letter-spacing: 0.04em;
+    }
+    .ad-title {
+      font-weight: 600;
+      color: #0f172a;
+      margin-top: 2px;
+    }
+    .ad-cta {
+      padding: 5px 10px;
+      border-radius: 4px;
+      background: #f1f5f9;
+      border: 1px solid #cbd5e1;
+      color: #334155;
+      font-weight: 500;
+      white-space: nowrap;
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="store-brand">
+      <span class="store-dot"></span>
+      <span>KeyCraft Store</span>
+    </div>
+    <div class="search-bar">Search keyboards, switches, keycaps…</div>
+    <div class="header-links">
+      <span>Deals</span>
+      <span>Orders</span>
+      <span class="cart-pill">Cart (1)</span>
+    </div>
+  </header>
+
+  <main class="page-wrap">
+    <div class="breadcrumb">Home / Peripherals / Mechanical Keyboards / KeyCraft Pro 75%</div>
+
+    <aside class="promo-banner" id="noise-banner">
+      <div>
+        <span class="promo-badge">Flash Deal</span>
+        <span id="rotating-copy">Free express shipping on orders over ₹999 · Code: KEYS10</span>
+      </div>
+      <div class="promo-meta">
+        <span id="server-noise">{{NOISE}}</span>
+        <span>·</span>
+        <span id="client-clock">live</span>
+      </div>
+    </aside>
+
+    <div class="product-layout">
+      <div class="gallery-card">
+        <div class="gallery-stage">
+          <svg width="320" height="150" viewBox="0 0 320 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Mechanical Keyboard illustration">
+            <rect x="16" y="22" width="288" height="106" rx="10" fill="#1e293b" stroke="#0f172a" stroke-width="2"/>
+            <rect x="28" y="34" width="264" height="82" rx="5" fill="#334155"/>
+            <g fill="#f8fafc">
+              <rect x="34" y="40" width="18" height="14" rx="2"/>
+              <rect x="56" y="40" width="18" height="14" rx="2"/>
+              <rect x="78" y="40" width="18" height="14" rx="2"/>
+              <rect x="100" y="40" width="18" height="14" rx="2"/>
+              <rect x="122" y="40" width="18" height="14" rx="2"/>
+              <rect x="144" y="40" width="18" height="14" rx="2"/>
+              <rect x="166" y="40" width="18" height="14" rx="2"/>
+              <rect x="188" y="40" width="18" height="14" rx="2"/>
+              <rect x="210" y="40" width="18" height="14" rx="2"/>
+              <rect x="232" y="40" width="18" height="14" rx="2"/>
+              <rect x="254" y="40" width="32" height="14" rx="2" fill="#2563eb"/>
+              <rect x="34" y="58" width="26" height="14" rx="2"/>
+              <rect x="64" y="58" width="18" height="14" rx="2"/>
+              <rect x="86" y="58" width="18" height="14" rx="2"/>
+              <rect x="108" y="58" width="18" height="14" rx="2"/>
+              <rect x="130" y="58" width="18" height="14" rx="2"/>
+              <rect x="152" y="58" width="18" height="14" rx="2"/>
+              <rect x="174" y="58" width="18" height="14" rx="2"/>
+              <rect x="196" y="58" width="18" height="14" rx="2"/>
+              <rect x="218" y="58" width="18" height="14" rx="2"/>
+              <rect x="240" y="58" width="46" height="14" rx="2"/>
+              <rect x="34" y="76" width="32" height="14" rx="2"/>
+              <rect x="70" y="76" width="18" height="14" rx="2"/>
+              <rect x="92" y="76" width="18" height="14" rx="2"/>
+              <rect x="114" y="76" width="18" height="14" rx="2"/>
+              <rect x="136" y="76" width="18" height="14" rx="2"/>
+              <rect x="158" y="76" width="18" height="14" rx="2"/>
+              <rect x="180" y="76" width="18" height="14" rx="2"/>
+              <rect x="202" y="76" width="18" height="14" rx="2"/>
+              <rect x="224" y="76" width="62" height="14" rx="2" fill="#e2e8f0"/>
+              <rect x="34" y="94" width="22" height="14" rx="2"/>
+              <rect x="60" y="94" width="22" height="14" rx="2"/>
+              <rect x="86" y="94" width="114" height="14" rx="2"/>
+              <rect x="204" y="94" width="24" height="14" rx="2"/>
+              <rect x="232" y="94" width="24" height="14" rx="2"/>
+              <rect x="260" y="94" width="26" height="14" rx="2"/>
+            </g>
+          </svg>
+        </div>
+        <div class="thumb-row">
+          <div class="thumb active">Front</div>
+          <div class="thumb">Side</div>
+          <div class="thumb">Switches</div>
+          <div class="thumb">In Box</div>
+        </div>
+
+        <div class="ad-box" id="ad-box">
+          <div>
+            <div class="ad-tag">Sponsored</div>
+            <div class="ad-title">DeskMat Felt XL — Charcoal · ₹599</div>
+          </div>
+          <span class="ad-cta">View offer</span>
+        </div>
+      </div>
+
+      <section class="product-card" id="product-card">
+        <div class="brand-tag">KeyCraft Hardware</div>
+        <h2 id="product-title">KeyCraft Pro 75% Mechanical Keyboard</h2>
+        <div class="rating-row">
+          <span class="stars">★★★★★</span>
+          <span>4.8 (312 reviews) · Wireless / USB-C</span>
+        </div>
+
+        <div class="price-box">
+          <div class="price-row">
+            <span>Price:</span>
+            {{PRICE_BLOCK}}
+            <span class="price-mrp">₹2,199</span>
+          </div>
+          <div class="stock-row">
+            <span class="stock-badge" id="stock-status">Only 3 left in stock</span>
+            <span style="color:#64748b">Ships within 24 hrs</span>
+          </div>
+        </div>
+
+        <ul class="specs-list">
+          <li>Hot-swappable tactile switches (Gasket mount)</li>
+          <li>Double-shot PBT keycaps · Graphite &amp; Cobalt</li>
+          <li>Tri-mode connectivity: USB-C, 2.4GHz &amp; Bluetooth 5.2</li>
+          <li>Up to 180 hours battery life per charge</li>
+        </ul>
+
+        <div class="cta-group">
+          <button type="button" class="btn-buy">Add to cart</button>
+          <button type="button" class="btn-wishlist">Save for later</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script>
+    let tick = 0;
+    const banners = [
+      'Free express shipping on orders over ₹999 · Code: KEYS10',
+      'Extra 5% instant discount on bank cards today',
+      '2-year replacement warranty included on all keyboards'
+    ];
+    const clockEl = document.getElementById('client-clock');
+    const copyEl = document.getElementById('rotating-copy');
+    setInterval(() => {
+      tick += 1;
+      if (clockEl) clockEl.textContent = 'tick-' + tick + '-' + Date.now();
+      if (copyEl && tick % 8 === 0) {
+        copyEl.textContent = banners[(tick / 8) % banners.length | 0];
+      }
+    }, 250);
+  </script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>EasyWatch – Auto Refresh &amp; Change Alerts</title>
+  <style>
+    :root { color-scheme: light dark; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+      margin: 0;
+      padding: 48px 20px;
+      background: #FFFFFF;
+      color: #101828;
+    }
+    main {
+      max-width: 640px;
+      margin: 0 auto;
+      background: #FFFFFF;
+      border: 1px solid #E4E7EC;
+      border-radius: 6px;
+      padding: 36px 32px;
+      text-align: center;
+    }
+    .brand-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 14px;
+    }
+    .brand-row img { width: 32px; height: 32px; border-radius: 6px; }
+    h1 {
+      margin: 0;
+      font-size: 30px;
+    }
+    .badge {
+      display: inline-block;
+      background: #E8EDFD;
+      color: #2F5BEA;
+      font-weight: 700;
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid #C7D4FA;
+      margin-bottom: 14px;
+    }
+    .pitch {
+      color: #475467;
+      font-size: 16px;
+      line-height: 1.6;
+      margin: 0 0 22px;
+    }
+    .features {
+      text-align: left;
+      margin: 0 auto 26px;
+      padding: 0 0 0 20px;
+      max-width: 500px;
+      color: #475467;
+      font-size: 14.5px;
+      line-height: 1.6;
+    }
+    .features li + li { margin-top: 8px; }
+    .btn-primary {
+      display: inline-block;
+      background: #2F5BEA;
+      color: #FFFFFF;
+      font-weight: 600;
+      font-size: 15px;
+      line-height: 1;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-bottom: 18px;
+    }
+    .btn-primary:hover {
+      background: #2449C7;
+      text-decoration: none;
+    }
+    .links {
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    a {
+      color: #2F5BEA;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    a:hover { text-decoration: underline; }
+    @media (prefers-color-scheme: dark) {
+      body { background: #0D1117; color: #E6EDF3; }
+      main { background: #161B22; border-color: #30363D; }
+      .badge { background: #1A2347; color: #6C8CFF; border-color: #2B3B75; }
+      .pitch, .features { color: #8B949E; }
+      a { color: #6C8CFF; }
+      .btn-primary { background: #2F5BEA; color: #FFFFFF; }
+      .btn-primary:hover { background: #2449C7; color: #FFFFFF; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="brand-row">
+      <img src="icon128.png" alt="EasyWatch icon">
+      <h1>EasyWatch</h1>
+    </div>
+    <div class="badge">Free · Open Source · Local Only</div>
+    <p class="pitch">
+      Auto refresh any tab and get alerted when the part you care about changes.
+    </p>
+    <ul class="features">
+      <li><strong>Visual element picker</strong>: click any price, status, or section on a page—or watch the whole page.</li>
+      <li><strong>Flexible intervals &amp; rules</strong>: refresh from 10s to 1h with optional jitter, text-appears, or number up/down alerts.</li>
+      <li><strong>Before / After diff view</strong>: inspect word-level side-by-side or inline diffs across up to 20 saved snapshots per tab.</li>
+      <li><strong>Local &amp; private</strong>: desktop notifications and built-in alert sounds run entirely in your browser with no account or tracking.</li>
+    </ul>
+    <div>
+      <a class="btn-primary" href="https://github.com/Narenkumar1234/easywatch">View on GitHub</a>
+    </div>
+    <div class="links">
+      <a href="privacy.html">Privacy policy</a>
+    </div>
+  </main>
+</body>
+</html>

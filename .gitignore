@@ -1,0 +1,13 @@
+node_modules/
+*.zip
+dist-pkg/
+research/
+notes/
+design-minimal/
+design/*.html
+design/*.png
+plan.md
+stitch-prompt.txt
+listing/
+test-results/
+.DS_Store

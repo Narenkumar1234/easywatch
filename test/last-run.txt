@@ -1,0 +1,38 @@
+[PASS] 1. Manifest constraints — name=40ch, desc=118ch, v=1.0.0
+[PASS] 2. SW starts & popup renders (light and dark, no console errors) — tab=1893352318, light=rgb(255, 255, 255), dark=rgb(13, 17, 23)
+[PASS] 3. Picker hover/click, ArrowUp/ArrowDown & Watch this confirm — selector="span.price-now", preview="₹1,499"
+[PASS] 4. Refresh timer <30s (10s interval over ~35s, only watched tab reloads) — reloads=3, gaps=[10.82s, 10.83s], otherTabReloads=0
+[PASS] 5. Noise does NOT alert in element mode — refreshCount=3, history=0, notifications=0
+[PASS] 14. Badge shows countdown /^\d+[smh]$/ while watching — badge="7s"
+[PASS] 6. Change detected (₹1,499 → ₹1,199), history, popup, notifications — history=[₹1,499 → ₹1,199], notifId=ew-change-1893352318-1796125753324
+[PASS] 15. Sound: offscreen document created on alert with no errors — offscreenObserved=true, playedCount=1
+[PASS] 7. Whole-page mode alerts on noise (separate tab) — status=changed, historyLen=1
+[PASS] 8. Alarms: >=30s uses ew-refresh-<tabId> & <30s has fallback alarm — 60s refresh+fallback alarms & <30s fallback alarm verified
+[PASS] 9. Jitter within 0.9x–1.1x of interval — helper[min=54.0, max=65.6], observed=[56.8s, 58.8s, 54.3s, 54.9s, 59.8s, 57.6s]
+[PASS] 10. maxRefreshes=2 (10s) stops after 2 reloads — status=stopped, refreshCount=2, totalLoads=3
+[PASS] 11. Element not found -> status notfound, badge "?", no alert — status=notfound, badge="?"
+[PASS] 12. Rules: contains, down, up (matching & non-matching changes) — contains (ignore Running, alert PASS), down (ignore 125, alert 80), up (ignore 70, alert 110)
+[PASS] 13. Pause/Resume/Stop/Refresh-now via messages — paused 15s (0 reloads), resumed, refresh-now immediate, stopped
+[PASS] 16. changes.html diff highlights & options.html Export/Import JSON — diff=[del:₹1,499, ins:₹1,199], import="Imported: settings updated, 1 active rule(s) merged."
+[PASS] 17. Tab close removes the watch — watch for tab 1893352318 removed on close
+
+==================== SUMMARY TABLE ====================
+PASS | 1. Manifest constraints | name=40ch, desc=118ch, v=1.0.0
+PASS | 2. SW starts & popup renders (light and dark, no console errors) | tab=1893352318, light=rgb(255, 255, 255), dark=rgb(13, 17, 23)
+PASS | 3. Picker hover/click, ArrowUp/ArrowDown & Watch this confirm | selector="span.price-now", preview="₹1,499"
+PASS | 4. Refresh timer <30s (10s interval over ~35s, only watched tab reloads) | reloads=3, gaps=[10.82s, 10.83s], otherTabReloads=0
+PASS | 5. Noise does NOT alert in element mode | refreshCount=3, history=0, notifications=0
+PASS | 14. Badge shows countdown /^\d+[smh]$/ while watching | badge="7s"
+PASS | 6. Change detected (₹1,499 → ₹1,199), history, popup, notifications | history=[₹1,499 → ₹1,199], notifId=ew-change-1893352318-1796125753324
+PASS | 15. Sound: offscreen document created on alert with no errors | offscreenObserved=true, playedCount=1
+PASS | 7. Whole-page mode alerts on noise (separate tab) | status=changed, historyLen=1
+PASS | 8. Alarms: >=30s uses ew-refresh-<tabId> & <30s has fallback alarm | 60s refresh+fallback alarms & <30s fallback alarm verified
+PASS | 9. Jitter within 0.9x–1.1x of interval | helper[min=54.0, max=65.6], observed=[56.8s, 58.8s, 54.3s, 54.9s, 59.8s, 57.6s]
+PASS | 10. maxRefreshes=2 (10s) stops after 2 reloads | status=stopped, refreshCount=2, totalLoads=3
+PASS | 11. Element not found -> status notfound, badge "?", no alert | status=notfound, badge="?"
+PASS | 12. Rules: contains, down, up (matching & non-matching changes) | contains (ignore Running, alert PASS), down (ignore 125, alert 80), up (ignore 70, alert 110)
+PASS | 13. Pause/Resume/Stop/Refresh-now via messages | paused 15s (0 reloads), resumed, refresh-now immediate, stopped
+PASS | 16. changes.html diff highlights & options.html Export/Import JSON | diff=[del:₹1,499, ins:₹1,199], import="Imported: settings updated, 1 active rule(s) merged."
+PASS | 17. Tab close removes the watch | watch for tab 1893352318 removed on close
+=======================================================
+Total: 17/17 passed
