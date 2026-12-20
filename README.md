@@ -2,6 +2,14 @@
 
 Auto refresh any tab and get alerted when the part you care about changes. Click an element to watch, get notified when it updates, and inspect old vs. new text side by side. Everything stays locally in your browser—no account, no cloud, no analytics.
 
+## Install from the Chrome Web Store
+
+[![Chrome Web Store](https://img.shields.io/chrome-web-store/v/edihipkikodajchlpcpacillpcmolhpd?label=Chrome%20Web%20Store)](https://chromewebstore.google.com/detail/edihipkikodajchlpcpacillpcmolhpd)
+
+Get EasyWatch directly from the Chrome Web Store:
+
+**[Add to Chrome](https://chromewebstore.google.com/detail/edihipkikodajchlpcpacillpcmolhpd)**
+
 ## Screenshots
 
 | Watching a tab (light) | Change detected (dark) | Before / After diff view |
